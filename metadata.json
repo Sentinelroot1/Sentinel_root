@@ -1,0 +1,5 @@
+{
+  "name": "Hello World Explorer",
+  "description": "A simple, elegant Hello World website designed to be deployed to Netlify.",
+  "requestFramePermissions": []
+}
